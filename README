@@ -1,0 +1,312 @@
+# Network Intrusion Detection Data Analysis
+
+## Project Overview
+
+This project focuses on analyzing network traffic data to identify normal and malicious network activities using data analysis and statistical techniques in Python.
+
+The notebook performs:
+- Data preprocessing
+- Data cleaning
+- Feature selection
+- Statistical analysis
+- Correlation analysis
+- Data visualization
+- Hypothesis testing
+
+The project is based on network intrusion detection data and aims to distinguish between:
+- Normal Traffic
+- Attack Traffic
+
+---
+
+# Objectives
+
+The main objectives of this project are:
+
+- To preprocess and clean network traffic data
+- To analyze traffic patterns
+- To compare normal and attack traffic
+- To visualize important traffic features
+- To perform statistical hypothesis testing
+- To understand relationships between network variables
+
+---
+
+# Ids file link: https://drive.google.com/file/d/10UBD68dvqgYqz2k1OFHEIcAohijg8HGv/view?usp=sharing
+
+## Programming Language
+- Python
+
+---
+
+## Libraries Used
+
+### Data Processing
+- pandas
+- numpy
+
+### Data Visualization
+- matplotlib
+- seaborn
+
+### Statistical Analysis
+- scipy
+
+---
+
+# Dataset Information
+
+The dataset used in this project is:
+
+```text
+ids.csv
+```
+
+The dataset contains network traffic records including:
+- Flow duration
+- Packet counts
+- Packet lengths
+- Traffic labels
+- Port information
+
+---
+
+# Features Used
+
+The notebook selects important network traffic features such as:
+
+- Destination Port
+- Flow Duration
+- Total Forward Packets
+- Total Backward Packets
+- Total Length of Forward Packets
+- Total Length of Backward Packets
+- Forward Packet Length Mean
+- Backward Packet Length Mean
+- Packet Length Mean
+- Flow Bytes/s
+- Flow Packets/s
+- Label
+
+---
+
+# Project Workflow
+
+## 1. Dataset Loading
+
+The dataset is loaded using pandas:
+
+```python
+df = pd.read_csv("ids.csv")
+```
+
+The last 50 records are displayed for inspection.
+
+---
+
+## 2. Feature Selection
+
+A new DataFrame is created using selected columns relevant to network traffic analysis.
+
+This helps reduce unnecessary data and improve analysis efficiency.
+
+---
+
+## 3. Data Cleaning
+
+The notebook checks for:
+- Missing values
+- Null values
+- Duplicate records
+
+Missing values are removed using:
+
+```python
+new_df = new_df.dropna()
+```
+
+---
+
+## 4. Label Renaming
+
+Traffic labels are simplified:
+
+| Original Label | New Label |
+|---|---|
+| BENIGN | Normal Traffic |
+| Infiltration | Attack |
+
+This improves readability during analysis.
+
+---
+
+# Data Analysis
+
+## Summary Statistics
+
+Statistical measures are calculated for numerical variables including:
+
+- Sum
+- Mean
+- Standard Deviation
+- Skewness
+- Kurtosis
+
+These statistics help understand data distribution and variability.
+
+---
+
+## Correlation Analysis
+
+A correlation matrix is generated to identify relationships between variables.
+
+The notebook identifies highly correlated features that may influence network behavior.
+
+---
+
+# Data Visualization
+
+The project includes several visualizations for better understanding of the data.
+
+---
+
+## 1. Bar Chart
+
+Displays frequency of:
+- Normal Traffic
+- Attack Traffic
+
+Purpose:
+- Compare traffic distribution
+
+---
+
+## 2. Pie Charts
+
+Pie charts are created for:
+- Average Flow Duration
+- Average Packet Length Mean
+
+Purpose:
+- Visualize proportional differences between traffic categories
+
+---
+
+## 3. Boxplot
+
+A boxplot is generated for:
+
+```text
+Fwd Packet Length Mean
+```
+
+Purpose:
+- Detect outliers
+- Compare distribution between normal and attack traffic
+
+---
+
+# Hypothesis Testing
+
+The project performs an Independent T-Test using:
+
+```python
+ttest_ind()
+```
+
+Purpose:
+- Compare flow duration between normal and attack traffic
+- Determine whether differences are statistically significant
+
+---
+
+# Key Learning Outcomes
+
+This project demonstrates understanding of:
+
+- Data preprocessing
+- Exploratory Data Analysis (EDA)
+- Statistical analysis
+- Correlation analysis
+- Data visualization
+- Hypothesis testing
+- Network intrusion detection concepts
+
+---
+
+# How to Run the Project
+
+## Step 1: Install Python
+
+Install Python 3.x.
+
+---
+
+## Step 2: Install Required Libraries
+
+Run:
+
+```bash
+pip install pandas numpy matplotlib seaborn scipy
+```
+
+---
+
+## Step 3: Open Notebook
+
+Open:
+
+```text
+Code(1).ipynb
+```
+
+---
+
+## Step 4: Run All Cells
+
+Execute all notebook cells sequentially.
+
+---
+
+# Results
+
+The analysis successfully:
+- Cleaned and processed the dataset
+- Identified differences between attack and normal traffic
+- Visualized traffic behavior
+- Applied statistical testing techniques
+
+---
+
+# Future Improvements
+
+Possible future enhancements include:
+
+- Machine Learning classification models
+- Real-time intrusion detection
+- Deep learning implementation
+- Automated anomaly detection
+- Larger dataset integration
+
+---
+
+# Applications
+
+This project can be applied in:
+- Cybersecurity systems
+- Intrusion Detection Systems (IDS)
+- Network monitoring
+- Threat analysis
+- Security research
+
+---
+
+# Author
+
+Aastha Karki
+
+---
+
+# License
+
+This project is developed for educational and academic purposes.
