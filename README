@@ -132,7 +132,7 @@ new_df = new_df.dropna()
 Traffic labels are simplified:
 
 | Original Label | New Label |
-|---|---|
+
 | BENIGN | Normal Traffic |
 | Infiltration | Attack |
 
@@ -304,9 +304,3 @@ This project can be applied in:
 # Author
 
 Aastha Karki
-
----
-
-# License
-
-This project is developed for educational and academic purposes.
